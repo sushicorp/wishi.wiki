@@ -11,4 +11,12 @@
 
 # Goの勉強
 
-情報アサリ
+[build-web-application-with-golang/preface.md at master · astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang/blob/master/ja/preface.md "build-web-application-with-golang/preface.md at master · astaxie/build-web-application-with-golang")
+
+ここで一通り勉強する。
+
+## 情報アサリ
+
+読み物系
+- [Source: Goについて思うこと 2016](http://blog.kentasuzuki.net/2016/12/go-2016.html "Source: Goについて思うこと 2016")
+- [Big Sky :: THE GO TOOL](http://mattn.kaoriya.net/software/lang/go/20120216093718.htm "Big Sky :: THE GO TOOL")
