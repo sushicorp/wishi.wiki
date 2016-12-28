@@ -15,6 +15,15 @@
 
 ここで一通り勉強する。
 
+## 開発環境(Vim)のセットアップ
+
+## xxx
+
+基礎(変数宣言、基本的な型) => [build-web-application-with-golang/02.2.md at master · astaxie/build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang/blob/master/ja/02.2.md "build-web-application-with-golang/02.2.md at master · astaxie/build-web-application-with-golang")
+
+
+
+
 ## 情報アサリ
 
 読み物系
